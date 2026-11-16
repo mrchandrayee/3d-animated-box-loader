@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <title>3D Animated Box Loader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>3D Animated Box Loader</h1>
+
+    <section class="loader-stage" aria-label="3D animated box loader">
+      <div class="loader-scene">
+        <div class="box-loader" aria-hidden="true">
+          <span class="box-face face-front"></span>
+          <span class="box-face face-back"></span>
+          <span class="box-face face-right"></span>
+          <span class="box-face face-left"></span>
+          <span class="box-face face-top"></span>
+          <span class="box-face face-bottom"></span>
+        </div>
+        <span class="orbit-piece piece-one"></span>
+        <span class="orbit-piece piece-two"></span>
+        <span class="orbit-piece piece-three"></span>
+      </div>
+    </section>
+
+    <section class="source-panel" aria-label="CSS source visible in the video">
+      <div class="editor-top"><span class="file-icon">CSS</span><strong>style.css</strong><span class="editor-right">•••</span></div>
+      <div class="source-scroll">
+<pre><code><span class="comment">/* 3D Animated Box Loader */</span>
+<span class="selector">.loader</span> {
+  <span class="property">position</span>: relative;
+  <span class="property">width</span>: <span class="value">100px</span>;
+  <span class="property">height</span>: <span class="value">100px</span>;
+  <span class="property">transform-style</span>: preserve-3d;
+  <span class="property">animation</span>: rotate <span class="value">4s</span> infinite linear;
+}
+
+<span class="selector">.loader span</span> {
+  <span class="property">position</span>: absolute;
+  <span class="property">width</span>: <span class="value">100%</span>;
+  <span class="property">height</span>: <span class="value">100%</span>;
+  <span class="property">border</span>: <span class="value">2px</span> solid #fff;
+  <span class="property">background</span>: rgba(0, 150, 255, .5);
+}
+
+<span class="at">@keyframes</span> rotate {
+  <span class="value">0%</span>   { transform: rotateX(0) rotateY(0) rotateZ(0); }
+  <span class="value">100%</span> { transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg); }
+}</code></pre>
+      </div>
+    </section>
+    <p class="hint">CSS 3D transforms · Continuous rotation · No external libraries</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
